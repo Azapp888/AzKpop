@@ -1,0 +1,17 @@
+[Unit]
+Description=AZKPOP Login Service
+After=network.target
+
+[Service]
+Type=simple
+User={{USER}}
+WorkingDirectory={{APP_DIR}}/Login
+ExecStart=/usr/bin/node server.js
+Restart=always
+RestartSec=5
+StandardOutput=append:{{APP_DIR}}/logs/login.log
+StandardError=append:{{APP_DIR}}/logs/login-error.log
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target
