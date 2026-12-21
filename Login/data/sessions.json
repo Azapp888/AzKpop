@@ -1,3 +1,38 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:209c80f69aae5a2234e1864cc84368c5118dee9a290c0e15557a8bcabe9add2c
-size 1360
+[
+  {
+    "id": 1,
+    "user_id": 1,
+    "session_token": "7b313af5540164c2e356f358e8e817f39de0b44c428c5f053068712f005207a3a5e245907f55711a19ac6f1de6087d4efc8a22deb7e80c30fec7c41cd821dba6",
+    "refresh_token": "df1e715bec9f6b646525e03bfd233b5f9b6d09c30f536b1f74ae22ed1c3146796d62531c241b1965501588bed9aacda756666effdc1451bc6ba3972ddbab7681",
+    "device_info": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+    "ip_address": "::1",
+    "site": "unknown",
+    "expires_at": "2026-06-05T20:12:36.761Z",
+    "created_at": "2026-05-29T20:12:36.761Z",
+    "updated_at": "2026-05-29T20:12:36.761Z"
+  },
+  {
+    "id": 1,
+    "user_id": 1,
+    "session_token": "8a1cdedb61d2ae2154bfdaac0fb90904ccf65771d18eec408fcbbbe8ef3bb0560e8b2274bab3d709cfccec4b82d7f2acee15cc6c613e5ec2e0d17468a3d6a2c1",
+    "refresh_token": "06dbc641742aadc7b0b95d750f109750d323e6880dff1aa045aa4413e1491956e2871319d41d6090499c65753b09ad42454df722d68c879a9a886f9d1f84ad3f",
+    "device_info": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+    "ip_address": "::1",
+    "site": "unknown",
+    "expires_at": "2026-06-06T08:09:21.367Z",
+    "created_at": "2026-05-30T08:09:21.367Z",
+    "updated_at": "2026-05-30T08:09:21.367Z"
+  },
+  {
+    "id": 1,
+    "user_id": 1,
+    "session_token": "a41930322fc30f6ab2a573d6bc44ab3883968b23d4e0ebc37e7623d0460d2ce8618114cef504f8c2b9703a17057729f34aff7c178ce7ce01dfbf3347e0b3a745",
+    "refresh_token": "fcf458c862e4d0b0ba6f43ece38076c504496d44699af73fccef64334b56a5dc21088c6ad6af2f49039e8efc56aef860cad75c43343a2ef5f4b01fadec750652",
+    "device_info": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+    "ip_address": "192.168.101.128",
+    "site": "unknown",
+    "expires_at": "2026-08-04T17:32:35.403Z",
+    "created_at": "2026-07-28T17:32:35.405Z",
+    "updated_at": "2026-07-28T17:32:35.405Z"
+  }
+]

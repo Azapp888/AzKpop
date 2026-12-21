@@ -1,3 +1,14 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:e62e523c48ed6fea4218ce867b92666c239f64890094aabcc784744be84c7c1c
-size 295
+[
+  {
+    "id": 1,
+    "account": "1325109145@qq.com",
+    "email": "1325109145@qq.com",
+    "phone": null,
+    "password_hash": {},
+    "nickname": "Azapp",
+    "avatar_url": null,
+    "status": 1,
+    "created_at": "2026-05-29T20:12:36.760Z",
+    "updated_at": "2026-05-29T20:12:36.760Z"
+  }
+]

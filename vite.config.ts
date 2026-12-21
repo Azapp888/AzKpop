@@ -1,3 +1,22 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:79a20a3164df95cba4bdb5224f47231a3bc256cd8cc4141da10bc4fd9293a753
-size 675
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+import tsconfigPaths from 'vite-tsconfig-paths'
+
+export default defineConfig({
+  plugins: [react(), tsconfigPaths()],
+  server: {
+    host: '0.0.0.0',
+    port: 3000,
+    proxy: {
+      '/api': {
+        target: 'http://localhost:8000',
+        changeOrigin: true,
+      },
+    },
+  },
+  preview: {
+    host: '0.0.0.0',
+    port: 3000,
+    allowedHosts: ['azkpop.azayu.top'],
+  },
+})

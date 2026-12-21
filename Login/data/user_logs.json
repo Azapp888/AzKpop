@@ -1,3 +1,42 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:2a81393a93d9f1e9d5eee014f01580ffc5beb35ad88e449f259e355745280d66
-size 995
+[
+  {
+    "id": 1,
+    "user_id": 1,
+    "action": "register_email",
+    "site": "unknown",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+    "details": null,
+    "created_at": "2026-05-29T20:12:36.760Z"
+  },
+  {
+    "id": 2,
+    "user_id": 1,
+    "action": "login_email",
+    "site": "unknown",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+    "details": null,
+    "created_at": "2026-05-29T20:12:36.761Z"
+  },
+  {
+    "id": 1,
+    "user_id": 1,
+    "action": "login_email",
+    "site": "unknown",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 Edg/148.0.0.0",
+    "details": null,
+    "created_at": "2026-05-30T08:09:21.367Z"
+  },
+  {
+    "id": 1,
+    "user_id": 1,
+    "action": "login_email",
+    "site": "unknown",
+    "ip_address": "192.168.101.128",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0",
+    "details": null,
+    "created_at": "2026-07-28T17:32:35.400Z"
+  }
+]
